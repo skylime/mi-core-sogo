@@ -1,6 +1,6 @@
 {
 	"name":         "core-sogo",
-	"version":      "23.4.0",
+	"version":      "23.4.1",
 	"description":  "core.io SOGo Server",
 	"organization": "SkyLime",
 	"brand":        "Instance",
